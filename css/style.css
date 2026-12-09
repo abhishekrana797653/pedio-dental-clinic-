@@ -2009,10 +2009,10 @@ textarea.form-control {
 /* PedioDent Reference Hero */
 .dental-hero {
   position: relative;
-  min-height: clamp(580px, 84vh, 780px);
-  padding-top: clamp(2rem, 4vw, 3.25rem);
+  min-height: clamp(620px, 88vh, 820px);
+  padding-top: clamp(1.5rem, 3vw, 2.5rem);
   padding-bottom: clamp(2.25rem, 4vw, 3.25rem);
-  background: radial-gradient(circle at 50% 42%, #FFFFFF 0%, #F1F2F4 62%, #E8EAEE 100%);
+  background: radial-gradient(circle at 50% 45%, #FFFFFF 0%, #FAFBFD 65%, #F2F4F7 100%);
   overflow: hidden;
   display: flex;
   align-items: stretch;
@@ -2028,7 +2028,7 @@ textarea.form-control {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: clamp(520px, 76vh, 700px);
+  min-height: clamp(560px, 80vh, 740px);
 }
 
 .dental-hero__stage {
@@ -2037,8 +2037,8 @@ textarea.form-control {
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  padding-top: clamp(0.5rem, 2vh, 1.5rem);
-  min-height: clamp(380px, 54vh, 520px);
+  padding-top: clamp(0.25rem, 1.5vh, 1rem);
+  min-height: clamp(440px, 60vh, 580px);
 }
 
 .dental-hero__backdrop-text {
@@ -2061,16 +2061,30 @@ textarea.form-control {
 .dental-hero__portrait-wrap {
   position: absolute;
   z-index: 3;
-  bottom: -36px;
+  bottom: -46px;
   left: 50%;
   transform: translateX(-50%);
-  width: clamp(290px, 35vw, 460px);
-  height: clamp(330px, 44vh, 450px);
+  width: clamp(360px, 46vw, 620px);
+  height: clamp(380px, 56vh, 560px);
   pointer-events: none;
   display: flex;
   align-items: flex-end;
   justify-content: center;
   animation: heroPortraitIn 850ms var(--ease-out) 140ms both;
+}
+
+.dental-hero__portrait-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 46% 47% at 50% 50%,
+    rgba(255, 255, 255, 0) 44%,
+    rgba(255, 255, 255, 0.58) 72%,
+    rgba(255, 255, 255, 0.96) 94%,
+    #FFFFFF 100%
+  );
 }
 
 @keyframes heroFadeUp {
@@ -2088,9 +2102,19 @@ textarea.form-control {
   height: 100%;
   object-fit: cover;
   object-position: center 22%;
-  -webkit-mask-image: radial-gradient(ellipse 50% 60% at 50% 48%, #000000 52%, transparent 96%);
-  mask-image: radial-gradient(ellipse 50% 60% at 50% 48%, #000000 52%, transparent 96%);
-  filter: contrast(1.02);
+  -webkit-mask-image: radial-gradient(
+    ellipse 46% 47% at 50% 50%,
+    #000000 36%,
+    rgba(0, 0, 0, 0.58) 62%,
+    transparent 90%
+  );
+  mask-image: radial-gradient(
+    ellipse 46% 47% at 50% 50%,
+    #000000 36%,
+    rgba(0, 0, 0, 0.58) 62%,
+    transparent 90%
+  );
+  filter: brightness(1.06) contrast(1.02) saturate(0.92);
 }
 
 .dental-hero__bottom {

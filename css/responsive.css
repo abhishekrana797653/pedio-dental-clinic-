@@ -131,9 +131,9 @@
   }
 
   .dental-hero__portrait-wrap {
-    width: clamp(260px, 52vw, 360px);
-    height: clamp(280px, 38vh, 360px);
-    bottom: -18px;
+    width: clamp(300px, 58vw, 420px);
+    height: clamp(320px, 44vh, 410px);
+    bottom: -24px;
   }
 
   .dental-hero__bottom {
