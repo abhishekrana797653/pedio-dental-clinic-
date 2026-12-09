@@ -1,0 +1,195 @@
+/* ==========================================================================
+   ADITYA STUDIO — Responsive Breakpoints (Tablet & Mobile)
+   ========================================================================== */
+
+@media (max-width: 1100px) {
+  .hero-grid,
+  .about-split,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-floating-card {
+    left: 16px;
+    bottom: 16px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bento-card--wide,
+  .bento-card--narrow,
+  .bento-card--third {
+    grid-column: span 6;
+  }
+}
+
+@media (max-width: 900px) {
+  .nav-desktop,
+  .header-cta-desktop,
+  .search-trigger__label,
+  .search-trigger kbd {
+    display: none;
+  }
+
+  .search-trigger {
+    width: 40px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .testimonials-track {
+    grid-auto-columns: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .stats-grid,
+  .form-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bento-card--wide,
+  .bento-card--narrow,
+  .bento-card--third {
+    grid-column: span 12;
+  }
+
+  .hero__meta-strip {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .hero-floating-card {
+    position: static;
+    margin-top: 14px;
+    max-width: none;
+  }
+
+  .slot-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form .btn {
+    width: 100%;
+  }
+
+  .back-to-top {
+    right: 16px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
+  }
+
+  .toast-region {
+    left: 16px;
+    right: 16px;
+    bottom: 72px;
+  }
+}
+
+
+/* ---------- PedioDent Hero & Right Contact Dock Responsive Rules ---------- */
+@media (max-width: 900px) {
+  .dental-hero__backdrop-text {
+    margin-top: -40px;
+  }
+
+  .dental-hero__portrait-wrap {
+    width: clamp(240px, 48vw, 340px);
+    height: clamp(300px, 42vh, 390px);
+    bottom: -24px;
+  }
+
+  .dental-hero__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .specialist-widget {
+    width: 100%;
+    max-width: 380px;
+  }
+}
+
+@media (max-width: 640px) {
+  .dental-hero {
+    min-height: 600px;
+  }
+
+  .dental-hero__stage {
+    min-height: 320px;
+  }
+
+  .dental-hero__backdrop-text {
+    font-size: clamp(2.6rem, 13.5vw, 4rem);
+    margin-top: -60px;
+  }
+
+  .right-contact-dock {
+    top: auto;
+    bottom: 14px;
+    right: 50%;
+    transform: translateX(50%);
+    flex-direction: row;
+    padding: 7px 12px;
+    gap: 10px;
+  }
+
+  .dock-tooltip {
+    display: none;
+  }
+
+  .back-to-top {
+    bottom: 82px;
+    right: 16px;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .intro-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .intro-grid {
+    grid-template-columns: 1fr;
+  }
+}

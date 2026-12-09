@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PedioDent — Modern Dental Care &amp; Smile Clinic | Dr. Aditya Rana</title>
+  <meta name="description" content="PedioDent Dental Clinic led by Dr. Aditya Rana in Indiranagar, Bengaluru. Gentle painless dental implants, smile design, clear aligners, root canal care, and instant appointment booking.">
+  <meta name="author" content="Dr. Aditya Rana">
+  <link rel="canonical" href="http://localhost:4173/index.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PedioDent — Gentle Modern Dental Care">
+  <meta property="og:description" content="Discover advanced dental care, personalized treatments, and trusted specialists in a calm modern clinic.">
+  <meta property="og:image" content="assets/images/dental-clinic-interior.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "PedioDent Dental Clinic",
+    "founder": "Dr. Aditya Rana",
+    "telephone": "+91-7815004848",
+    "email": "adityarana814498587@gmail.com",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "420"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "100 Feet Road, Indiranagar",
+      "addressLocality": "Bengaluru",
+      "addressRegion": "KA",
+      "postalCode": "560038",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Navbar matching PedioDent Reference -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="PedioDent Dental Clinic Home">
+        <img src="assets/icons/logo.svg" alt="" width="34" height="34">
+        <span>PedioDent</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="#locations" class="nav-link">Locations</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="contact.html" class="nav-link">Booking</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn--obsidian btn--sm header-cta-desktop">
+          Contact
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </a>
+
+        <button type="button" class="icon-btn mobile-menu-toggle" id="mobile-menu-open" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-drawer__head">
+        <span class="brand-logo"><img src="assets/icons/logo.svg" alt="" width="30" height="30"><span>PedioDent</span></span>
+        <button type="button" class="icon-btn" id="mobile-menu-close" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="Mobile Menu Links">
+        <a href="index.html" class="nav-link" aria-current="page">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="#reviews" class="nav-link">Google Reviews</a>
+        <a href="#locations" class="nav-link">Locations</a>
+        <a href="contact.html" class="nav-link">Book Appointment</a>
+      </nav>
+    </div>
+    <div class="mobile-drawer__foot">
+      <a href="contact.html" class="btn btn--obsidian" style="width:100%;">Book Your Appointment</a>
+      <a href="tel:+917815004848" class="btn btn--secondary" style="width:100%;">Call +91 7815004848</a>
+    </div>
+  </aside>
+
+  <!-- Right-Side Floating Quick Contact Dock (Call, WhatsApp, Email, Instagram, Map) -->
+  <aside class="right-contact-dock" aria-label="Quick Contact Actions">
+    <a href="tel:+917815004848" class="dock-item dock-item--call" aria-label="Call +91 7815004848">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+      <span class="dock-tooltip">Call: +91 7815004848</span>
+    </a>
+
+    <a href="https://wa.me/917815004848?text=Hi%20PedioDent%2C%20I%20would%20like%20to%20book%20a%20dental%20appointment." target="_blank" rel="noopener noreferrer" class="dock-item dock-item--whatsapp" aria-label="WhatsApp +91 7815004848">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      </svg>
+      <span class="dock-tooltip">WhatsApp Clinic</span>
+    </a>
+
+    <a href="mailto:adityarana814498587@gmail.com" class="dock-item" aria-label="Email adityarana814498587@gmail.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+        <polyline points="22,6 12,13 2,6"></polyline>
+      </svg>
+      <span class="dock-tooltip">Email Clinic</span>
+    </a>
+
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="dock-item dock-item--instagram" aria-label="PedioDent Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+      </svg>
+      <span class="dock-tooltip">Instagram</span>
+    </a>
+
+    <a href="https://maps.google.com/?q=100+Feet+Road,+Indiranagar,+Bengaluru+560038" target="_blank" rel="noopener noreferrer" class="dock-item dock-item--map" aria-label="Open Clinic on Google Maps">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+        <circle cx="12" cy="10" r="3"></circle>
+      </svg>
+      <span class="dock-tooltip">Google Maps</span>
+    </a>
+  </aside>
+
+  <main id="main-content">
+    <!-- 1. Hero Section (PedioDent Reference Design) -->
+    <section class="dental-hero">
+      <div class="container dental-hero__inner">
+        <div class="dental-hero__stage">
+          <h1 class="dental-hero__backdrop-text">DENTAL CARE</h1>
+          <div class="dental-hero__ellipse" aria-hidden="true"></div>
+          <div class="dental-hero__portrait-wrap">
+            <img
+              class="dental-hero__portrait"
+              src="assets/images/dental-smile-design.jpg"
+              alt="Smiling patient showing natural healthy teeth at PedioDent Dental Care"
+              width="720"
+              height="760">
+          </div>
+        </div>
+
+        <div class="dental-hero__bottom">
+          <div class="dental-hero__copy">
+            <p class="dental-hero__lead">
+              Discover advanced care, personalized treatments, and trusted experts in a gentle, modern environment.
+            </p>
+            <a href="contact.html" class="btn btn--obsidian">
+              Book Your Appointment
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modern Intro & Care Standards Section -->
+    <section class="intro-band" aria-label="Modern Clinic Intro">
+      <div class="container">
+        <div class="intro-band__head reveal">
+          <div>
+            <span class="eyebrow">The PedioDent Standard</span>
+            <h2 class="intro-band__title">Dentistry designed to feel <span class="serif-accent">calm, transparent,</span> and pain-free.</h2>
+          </div>
+          <div class="availability-pill" style="margin-bottom:0;">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Mon–Sat · 09:30 AM – 08:30 PM IST</span>
+          </div>
+        </div>
+
+        <div class="intro-grid">
+          <article class="intro-card reveal">
+            <div class="intro-card__top">
+              <div class="intro-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              </div>
+              <span class="intro-card__num">01</span>
+            </div>
+            <h3 class="intro-card__title">Class-B Autoclave Sterile</h3>
+            <p class="intro-card__desc">7-step hospital-grade sterilization with sealed pouches opened right before your eyes.</p>
+          </article>
+
+          <article class="intro-card reveal">
+            <div class="intro-card__top">
+              <div class="intro-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+              </div>
+              <span class="intro-card__num">02</span>
+            </div>
+            <h3 class="intro-card__title">Pain-Free Laser Tech</h3>
+            <p class="intro-card__desc">Computer-assisted topical numbing and micro-dentistry for calm, needle-gentle visits.</p>
+          </article>
+
+          <article class="intro-card reveal">
+            <div class="intro-card__top">
+              <div class="intro-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              </div>
+              <span class="intro-card__num">03</span>
+            </div>
+            <h3 class="intro-card__title">Zero Wait-Time Slots</h3>
+            <p class="intro-card__desc">Respecting your schedule with on-time specialist seating and instant 3D intraoral scans.</p>
+          </article>
+
+          <article class="intro-card reveal">
+            <div class="intro-card__top">
+              <div class="intro-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+              </div>
+              <span class="intro-card__num">04</span>
+            </div>
+            <h3 class="intro-card__title">4.9 ★ Google Rated</h3>
+            <p class="intro-card__desc">Backed by 420+ verified family reviews across Indiranagar and greater Bengaluru.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Featured Treatment Cards (Just Below Hero) -->
+    <section class="section" id="treatments">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">Signature Treatments</span>
+            <h2 class="section-title">Comprehensive care crafted for <span class="serif-accent">lifelong smiles.</span></h2>
+          </div>
+          <a href="services.html" class="btn btn--secondary">Explore All Treatments</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="treatment-card reveal">
+            <div class="treatment-card__media">
+              <img src="assets/images/dental-smile-design.jpg" alt="Cosmetic smile design and porcelain veneers" loading="lazy" width="600" height="375">
+            </div>
+            <div class="treatment-card__body">
+              <span class="eyebrow" style="margin-bottom:6px;">Cosmetic Dentistry</span>
+              <h3 class="card__title">Smile Design &amp; Veneers</h3>
+              <p class="card__text">Ultra-thin natural porcelain veneers, digital smile previews, and laser teeth whitening tailored to your facial symmetry.</p>
+              <div class="treatment-card__footer">
+                <span class="tag">2 Visits</span>
+                <a href="contact.html?treatment=smile-design" class="btn btn--obsidian btn--sm">Book Visit →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="treatment-card reveal">
+            <div class="treatment-card__media">
+              <img src="assets/images/dental-aligners.jpg" alt="Crystal clear invisible orthodontic dental aligners" loading="lazy" width="600" height="375">
+            </div>
+            <div class="treatment-card__body">
+              <span class="eyebrow" style="margin-bottom:6px;">Orthodontics</span>
+              <h3 class="card__title">Invisible Clear Aligners</h3>
+              <p class="card__text">3D digitally scanned custom aligners for discreet, comfortable alignment without metal brackets or painful tightening.</p>
+              <div class="treatment-card__footer">
+                <span class="tag">Free 3D Scan</span>
+                <a href="contact.html?treatment=aligners" class="btn btn--obsidian btn--sm">Book Visit →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="treatment-card reveal">
+            <div class="treatment-card__media">
+              <img src="assets/images/dental-implants-tech.jpg" alt="3D intraoral dental scanner and guided implant planning" loading="lazy" width="600" height="375">
+            </div>
+            <div class="treatment-card__body">
+              <span class="eyebrow" style="margin-bottom:6px;">Implantology</span>
+              <h3 class="card__title">3D Guided Dental Implants</h3>
+              <p class="card__text">Keyhole Swiss-grade titanium implants with 3D CBCT guidance and painless single-sitting root canal micro-endodontics.</p>
+              <div class="treatment-card__footer">
+                <span class="tag">99.2% Success</span>
+                <a href="contact.html?treatment=implants" class="btn btn--obsidian btn--sm">Book Visit →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About the Clinic & Why Choose Us -->
+    <section class="section section--subtle" id="about">
+      <div class="container about-split">
+        <div class="portrait-card reveal" style="aspect-ratio: 4 / 3.4;">
+          <img src="assets/images/dental-clinic-interior.jpg" alt="Serene modern PedioDent dental treatment suite with natural oak wood and daylight" loading="lazy" width="800" height="680">
+          <div class="portrait-caption">
+            <div>
+              <strong>PedioDent Flagship Suite</strong>
+              <span>100 Feet Road, Indiranagar, Bengaluru</span>
+            </div>
+            <span class="tag" style="background:rgba(255,255,255,0.14);color:#FFF;border-color:rgba(255,255,255,0.2);">ISO Sterile</span>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <span class="eyebrow">Why Patients Choose PedioDent</span>
+          <h2 class="section-title">Calm, transparent dentistry built around <span class="serif-accent">your comfort.</span></h2>
+          <p class="section-lead" style="margin-top: 14px;">
+            Led by Dr. Aditya Rana, PedioDent replaces clinical anxiety with sunlit treatment suites, upfront treatment plans, and gentle digital diagnostics.
+          </p>
+          <ul class="checklist">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>Pain-Free Protocols:</strong> Computer-controlled topical numbing and whisper-quiet ultrasonic tools.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>Transparent Pricing:</strong> Clear written estimates before any procedure begins—zero surprise bills.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>Hospital-Grade Hygiene:</strong> 7-step Class-B autoclave sterilization for every single instrument pouch.</span>
+            </li>
+          </ul>
+          <a href="about.html" class="btn btn--secondary">Meet Our Dental Specialists →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Clinic Gallery & Case Studies (Filterable + Lightbox) -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">Clinic &amp; Smile Gallery</span>
+            <h2 class="section-title">Inside PedioDent &amp; <span class="serif-accent">real transformations.</span></h2>
+          </div>
+          <p class="section-lead" style="max-width: 44ch;">Filter by specialty or inspect any suite &amp; smile case in our full-screen gallery lightbox.</p>
+        </div>
+
+        <div class="portfolio-toolbar" role="region" aria-label="Gallery Filter Controls">
+          <div class="filter-pills" role="group" aria-label="Filter gallery by dental specialty">
+            <button type="button" class="filter-pill js-filter-pill is-active" data-category="all" aria-pressed="true">All Care</button>
+            <button type="button" class="filter-pill js-filter-pill" data-category="cosmetic" aria-pressed="false">Cosmetic</button>
+            <button type="button" class="filter-pill js-filter-pill" data-category="orthodontics" aria-pressed="false">Orthodontics</button>
+            <button type="button" class="filter-pill js-filter-pill" data-category="implants" aria-pressed="false">Implants</button>
+            <button type="button" class="filter-pill js-filter-pill" data-category="clinic" aria-pressed="false">Clinic Suite</button>
+          </div>
+
+          <div class="portfolio-controls">
+            <label for="portfolio-search" class="sr-only">Search gallery</label>
+            <input type="search" id="portfolio-search" class="input-compact" placeholder="Search treatments...">
+            <label for="portfolio-sort" class="sr-only">Sort gallery</label>
+            <select id="portfolio-sort" class="input-compact">
+              <option value="featured">Sort: Featured</option>
+              <option value="newest">Sort: Newest</option>
+              <option value="impact">Sort: Top Outcomes</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid-2" id="portfolio-grid"></div>
+        <div class="empty-state" id="portfolio-empty" hidden>
+          No gallery items match your filter. Try selecting <strong>All Care</strong>.
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Clinic Statistics -->
+    <section class="section stats-band" aria-label="Clinic Achievements">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Patient Trust Metrics</span>
+          <h2 class="section-title">Proven clinical excellence across <span class="serif-accent">every smile.</span></h2>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box reveal">
+            <div class="stat-box__number" data-count-to="12500" data-decimals="0" data-suffix="+">12500+</div>
+            <div class="stat-box__label">Happy Smiles Treated</div>
+            <div class="stat-box__sub">Family, cosmetic &amp; restorative patients</div>
+          </div>
+          <div class="stat-box reveal">
+            <div class="stat-box__number" data-count-to="4.9" data-decimals="1" data-suffix="★">4.9★</div>
+            <div class="stat-box__label">Google Review Rating</div>
+            <div class="stat-box__sub">Verified across 420+ Google patient reviews</div>
+          </div>
+          <div class="stat-box reveal">
+            <div class="stat-box__number" data-count-to="99.2" data-decimals="1" data-suffix="%">99.2%</div>
+            <div class="stat-box__label">Implant Integration Rate</div>
+            <div class="stat-box__sub">3D guided digital precision</div>
+          </div>
+          <div class="stat-box reveal">
+            <div class="stat-box__number" data-count-to="100" data-decimals="0" data-suffix="%">100%</div>
+            <div class="stat-box__label">Autoclave Sterile Protocol</div>
+            <div class="stat-box__sub">Sealed surgical pouches opened chairside</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Verified Google Reviews Section -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">Verified Google Reviews</span>
+            <h2 class="section-title">Loved by families across <span class="serif-accent">Bengaluru.</span></h2>
+          </div>
+          <div class="testimonial-controls">
+            <button type="button" class="icon-btn" id="testimonial-prev" aria-label="Previous Google review">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button type="button" class="icon-btn" id="testimonial-next" aria-label="Next Google review">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="google-summary-bar reveal">
+          <div class="google-rating-cluster">
+            <div class="google-g-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24">
+                <path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.68-.22-2.47H12v4.68h6.46a5.52 5.52 0 0 1-2.4 3.62v3.01h3.88c2.27-2.09 3.56-5.17 3.56-8.84z"/>
+                <path fill="#34A853" d="M12 24c3.24 0 5.96-1.07 7.95-2.91l-3.88-3.01c-1.07.72-2.45 1.15-4.07 1.15-3.13 0-5.78-2.11-6.73-4.96H1.26v3.1A12 12 0 0 0 12 24z"/>
+                <path fill="#FBBC05" d="M5.27 14.27A7.2 7.2 0 0 1 4.9 12c0-.79.14-1.56.37-2.27v-3.1H1.26A12 12 0 0 0 0 12c0 1.94.46 3.77 1.26 5.37l4.01-3.1z"/>
+                <path fill="#EA4335" d="M12 4.77c1.76 0 3.34.61 4.59 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.69 1.26 6.63l4.01 3.1C6.22 6.88 8.87 4.77 12 4.77z"/>
+              </svg>
+            </div>
+            <div>
+              <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+                <strong style="font-size:1.35rem;">4.9</strong>
+                <span class="google-stars-lg" aria-label="4.9 out of 5 stars on Google">★★★★★</span>
+                <span style="color:var(--text-muted);font-size:0.9rem;">Based on <strong>420+ Google Reviews</strong></span>
+              </div>
+              <div style="font-size:0.84rem;color:var(--text-muted);">PedioDent Dental Clinic · Indiranagar, Bengaluru</div>
+            </div>
+          </div>
+
+          <a href="https://maps.google.com/?q=100+Feet+Road,+Indiranagar,+Bengaluru+560038" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">
+            Read All on Google Maps →
+          </a>
+        </div>
+
+        <div class="testimonials-viewport">
+          <div class="testimonials-track" id="testimonials-track">
+            <article class="testimonial-card">
+              <div>
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
+                  <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  <span class="google-review-badge">Google Review · 2 weeks ago</span>
+                </div>
+                <p class="testimonial-quote" style="margin-top: 14px;">
+                  “I walked in terrified for a root canal, and Dr. Aditya Rana made it completely painless in a single sitting. The clinic feels like a calm boutique lounge, not a hospital.”
+                </p>
+              </div>
+              <div class="testimonial-author">
+                <div class="author-badge">
+                  <span class="author-avatar" aria-hidden="true">AS</span>
+                  <div>
+                    <strong>Aarav Sharma</strong>
+                    <div style="font-size:0.82rem;color:var(--text-muted);">Painless Root Canal</div>
+                  </div>
+                </div>
+                <span class="tag">Verified</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div>
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
+                  <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  <span class="google-review-badge">Google Review · 1 month ago</span>
+                </div>
+                <p class="testimonial-quote" style="margin-top: 14px;">
+                  “Got my clear aligners at PedioDent after seeing my 3D smile preview on screen. Zero hidden fees, super punctual appointments, and my smile transformed in 7 months!”
+                </p>
+              </div>
+              <div class="testimonial-author">
+                <div class="author-badge">
+                  <span class="author-avatar" aria-hidden="true">NP</span>
+                  <div>
+                    <strong>Neha Patel</strong>
+                    <div style="font-size:0.82rem;color:var(--text-muted);">Invisible Aligners</div>
+                  </div>
+                </div>
+                <span class="tag">Verified</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div>
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
+                  <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  <span class="google-review-badge">Google Review · 1 month ago</span>
+                </div>
+                <p class="testimonial-quote" style="margin-top: 14px;">
+                  “Brought my 7-year-old daughter and elderly father together. Both Dr. Ananya and Dr. Aditya were endlessly patient, gentle, and explained every X-ray clearly.”
+                </p>
+              </div>
+              <div class="testimonial-author">
+                <div class="author-badge">
+                  <span class="author-avatar" aria-hidden="true">VK</span>
+                  <div>
+                    <strong>Vikram Kulkarni</strong>
+                    <div style="font-size:0.82rem;color:var(--text-muted);">Family &amp; Implants</div>
+                  </div>
+                </div>
+                <span class="tag">Verified</span>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div id="testimonial-dots" style="display:flex;gap:8px;justify-content:center;margin-top:22px;"></div>
+      </div>
+    </section>
+
+    <!-- 7. Dental Care Packages -->
+    <section class="section section--subtle" id="pricing">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">Transparent Care Plans</span>
+            <h2 class="section-title">Clear pricing with <span class="serif-accent">zero surprise fees.</span></h2>
+          </div>
+          <div class="currency-toggle" role="group" aria-label="Select pricing currency">
+            <button type="button" class="currency-btn js-currency-btn is-active" data-currency="INR" aria-pressed="true">INR (₹)</button>
+            <button type="button" class="currency-btn js-currency-btn" data-currency="USD" aria-pressed="false">USD ($)</button>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <article class="pricing-card reveal">
+            <span class="eyebrow" style="margin-bottom:6px;">01 / Preventive Care</span>
+            <h3 class="card__title">Digital Checkup &amp; Hygiene</h3>
+            <p class="card__text">Comprehensive exam, digital X-ray, ultrasonic scaling, and enamel polishing.</p>
+            <div class="pricing-price" data-price-inr="1499">₹1,499</div>
+            <div class="pricing-period">Single 45-Min Visit</div>
+            <ul class="pricing-features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>Full specialist consultation</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>Pain-free ultrasonic scaling &amp; polish</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>Digital intraoral photo check</li>
+            </ul>
+            <a href="contact.html?treatment=preventive-checkup" class="btn btn--secondary">Book Checkup</a>
+          </article>
+
+          <article class="pricing-card pricing-card--featured reveal">
+            <span class="pricing-badge">Most Booked</span>
+            <span class="eyebrow" style="margin-bottom:6px;">02 / Smile Makeover</span>
+            <h3 class="card__title">Bright Smile &amp; Whitening</h3>
+            <p class="card__text">In-clinic laser whitening plus desensitizing serum and personalized home care kit.</p>
+            <div class="pricing-price" data-price-inr="8500">₹8,500</div>
+            <div class="pricing-period">Up to 6 Shades Brighter in 1 Hour</div>
+            <ul class="pricing-features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>Pre-whitening ultrasonic polish</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>Cold-light enamel-safe laser session</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>Sensitivity shield &amp; shade check</li>
+            </ul>
+            <a href="contact.html?treatment=smile-design" class="btn btn--obsidian">Book Smile Session</a>
+          </article>
+
+          <article class="pricing-card reveal">
+            <span class="eyebrow" style="margin-bottom:6px;">03 / Annual Family Plan</span>
+            <h3 class="card__title">PedioDent Family Care</h3>
+            <p class="card__text">Year-round preventive dental coverage for up to 4 family members with priority slots.</p>
+            <div class="pricing-price" data-price-inr="5999">₹5,999</div>
+            <div class="pricing-period">Per Year · Up to 4 Members</div>
+            <ul class="pricing-features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>2 cleanings &amp; checkups per member</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>15% savings on aligners &amp; implants</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>Same-day emergency priority care</li>
+            </ul>
+            <a href="contact.html?treatment=family-plan" class="btn btn--secondary">Enroll Family Plan</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ Accordion -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <div class="section-header">
+          <span class="eyebrow">Patient FAQs</span>
+          <h2 class="section-title">Everything you need to know <span class="serif-accent">before visiting.</span></h2>
+        </div>
+
+        <div class="portfolio-toolbar" style="margin-bottom: 20px;">
+          <div class="filter-pills">
+            <button type="button" class="filter-pill js-faq-cat is-active" data-faq-cat="all">All</button>
+            <button type="button" class="filter-pill js-faq-cat" data-faq-cat="comfort">Comfort</button>
+            <button type="button" class="filter-pill js-faq-cat" data-faq-cat="treatments">Treatments</button>
+            <button type="button" class="filter-pill js-faq-cat" data-faq-cat="booking">Booking</button>
+          </div>
+          <label for="faq-search" class="sr-only">Search dental FAQs</label>
+          <input type="search" id="faq-search" class="input-compact" placeholder="Search questions...">
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item is-open" data-faq-cat="comfort">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-ans-1">
+              <span>Are root canals and dental implants painful?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-ans-1">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">No. We use warm topical numbing gels, gentle computer-assisted anesthesia, and 3D keyhole guidance so you feel calm pressure at most—never sharp pain.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item" data-faq-cat="booking">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-2">
+              <span>Do you accept walk-ins or same-day dental emergencies?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-ans-2">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">Yes! We reserve daily emergency slots for toothaches, chipped teeth, or swelling. Call or WhatsApp +91 7815004848 for immediate triage.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item" data-faq-cat="treatments">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-3">
+              <span>How long do clear aligners take to straighten teeth?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-ans-3">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">Most mild-to-moderate alignment cases finish in 6 to 10 months. During your first 3D scan visit, you preview your projected final smile before starting.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Clinic Location & Google Map -->
+    <section class="section section--subtle" id="locations">
+      <div class="container contact-layout">
+        <div class="reveal">
+          <span class="eyebrow">Visit PedioDent Clinic</span>
+          <h2 class="section-title">Book your visit or <span class="serif-accent">walk right in.</span></h2>
+          <p class="section-lead" style="margin-top: 14px; margin-bottom: 24px;">
+            Open Monday to Saturday, 09:30 AM – 08:30 PM IST. Free valet parking available outside our Indiranagar clinic.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px;">
+            <a href="contact.html" class="btn btn--obsidian">Book Your Appointment</a>
+            <a href="tel:+917815004848" class="btn btn--secondary">Call +91 7815004848</a>
+            <a href="https://wa.me/917815004848" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">WhatsApp Us</a>
+          </div>
+          <div class="contact-channel-card">
+            <div class="card__icon" style="margin-bottom:0;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </div>
+            <div>
+              <strong>100 Feet Road, Indiranagar, Bengaluru 560038</strong>
+              <div style="font-size:0.86rem;color:var(--text-muted);">adityarana814498587@gmail.com · +91 7815004848</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-card reveal">
+          <iframe
+            class="map-frame"
+            title="PedioDent Dental Clinic Location Map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=100+Feet+Road,+Indiranagar,+Bengaluru,+Karnataka+560038&amp;output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="color:#FAF9F6;">
+            <img src="assets/icons/logo.svg" alt="" width="34" height="34">
+            <span>PedioDent</span>
+          </a>
+          <p style="color:var(--text-on-dark-muted); font-size:0.92rem; margin-top:14px; max-width:34ch;">
+            Gentle, modern dental care in Indiranagar, Bengaluru—combining 3D precision with calm spa-grade hospitality.
+          </p>
+          <div class="social-row">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="https://wa.me/917815004848" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            </a>
+            <a href="https://maps.google.com/?q=100+Feet+Road,+Indiranagar,+Bengaluru+560038" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Google Maps">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Clinic Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Treatments &amp; Care</a></li>
+            <li><a href="about.html">Doctors &amp; About Us</a></li>
+            <li><a href="index.html#reviews">Google Reviews</a></li>
+            <li><a href="contact.html">Book Appointment</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Direct Contact</h3>
+          <ul class="footer-links">
+            <li><a href="tel:+917815004848">+91 7815004848</a></li>
+            <li><a href="mailto:adityarana814498587@gmail.com">adityarana814498587@gmail.com</a></li>
+            <li><a href="https://wa.me/917815004848" target="_blank" rel="noopener noreferrer">WhatsApp Clinic</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://maps.google.com/?q=100+Feet+Road,+Indiranagar,+Bengaluru+560038" target="_blank" rel="noopener noreferrer">Clinic Google Map</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Smile Care Reminders</h3>
+          <p style="font-size:0.88rem;color:var(--text-on-dark-muted);">Get 6-month dental hygiene reminders &amp; seasonal checkup alerts.</p>
+          <form class="newsletter-form js-newsletter-form" novalidate>
+            <label for="footer-newsletter-index" class="sr-only">Email address</label>
+            <input type="email" id="footer-newsletter-index" placeholder="you@email.com" required>
+            <button type="submit" class="btn btn--primary btn--sm">Subscribe</button>
+          </form>
+          <p class="newsletter-status" aria-live="polite" style="font-size:0.82rem;margin-top:8px;min-height:1.2em;"></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 PedioDent Dental Clinic · Dr. Aditya Rana. All rights reserved.</span>
+        <div style="display:flex;gap:18px;">
+          <a href="sitemap.xml">Sitemap</a>
+          <a href="robots.txt">Robots.txt</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <!-- Global Search Modal -->
+  <div class="modal-overlay" id="search-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="search-modal-label">
+    <div class="search-dialog">
+      <div class="search-dialog__head">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <label id="search-modal-label" for="search-input" class="sr-only">Search dental treatments and pages</label>
+        <input type="search" id="search-input" class="search-dialog__input" placeholder="Search treatments, doctors, reviews, booking...">
+        <button type="button" class="btn btn--secondary btn--sm" id="search-close-btn">Esc</button>
+      </div>
+      <div class="search-dialog__results" id="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-overlay" id="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-dialog">
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="">
+        <button type="button" class="lightbox-nav-btn lightbox-nav-btn--prev" id="lightbox-prev" aria-label="Previous gallery item">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+        <button type="button" class="lightbox-nav-btn lightbox-nav-btn--next" id="lightbox-next" aria-label="Next gallery item">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </div>
+      <div class="lightbox-meta">
+        <div style="max-width:64ch;">
+          <div id="lightbox-category" class="eyebrow" style="margin-bottom:4px;"></div>
+          <h3 id="lightbox-title" style="font-size:1.35rem;font-weight:700;margin-bottom:6px;"></h3>
+          <p id="lightbox-desc" style="color:#B9BEC8;font-size:0.93rem;"></p>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;">
+          <span id="lightbox-metric" class="tag" style="background:rgba(43,196,125,0.16);color:#6FF0B3;border-color:rgba(43,196,125,0.35);"></span>
+          <span id="lightbox-counter" style="font-family:var(--font-mono);font-size:0.8rem;color:#9BA1AE;"></span>
+          <button type="button" class="btn btn--ghost-light btn--sm" id="lightbox-close">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

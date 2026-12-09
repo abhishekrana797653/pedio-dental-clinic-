@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment &amp; Clinic Contact — PedioDent Dental Care</title>
+  <meta name="description" content="Book your dental appointment online at PedioDent Dental Clinic in Bengaluru. Select treatment, specialist, date, time slot, or call +91 7815004848.">
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="PedioDent Home">
+        <img src="assets/icons/logo.svg" alt="" width="34" height="34">
+        <span>PedioDent</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="index.html#locations" class="nav-link">Locations</a>
+        <a href="index.html#reviews" class="nav-link">Reviews</a>
+        <a href="contact.html" class="nav-link" aria-current="page">Booking</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+917815004848" class="btn btn--obsidian btn--sm header-cta-desktop">Call +91 7815004848</a>
+        <button type="button" class="icon-btn mobile-menu-toggle" id="mobile-menu-open" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-drawer__head">
+        <span class="brand-logo"><img src="assets/icons/logo.svg" alt="" width="30" height="30"><span>PedioDent</span></span>
+        <button type="button" class="icon-btn" id="mobile-menu-close" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="Mobile Menu Links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="index.html#reviews" class="nav-link">Reviews</a>
+        <a href="contact.html" class="nav-link" aria-current="page">Book Appointment</a>
+      </nav>
+    </div>
+    <div class="mobile-drawer__foot">
+      <a href="tel:+917815004848" class="btn btn--obsidian" style="width:100%;">Call +91 7815004848</a>
+    </div>
+  </aside>
+
+  <!-- Right-Side Floating Quick Contact Dock -->
+  <aside class="right-contact-dock" aria-label="Quick Contact Actions">
+    <a href="tel:+917815004848" class="dock-item dock-item--call" aria-label="Call +91 7815004848">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      <span class="dock-tooltip">Call: +91 7815004848</span>
+    </a>
+    <a href="https://wa.me/917815004848" target="_blank" rel="noopener noreferrer" class="dock-item dock-item--whatsapp" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+      <span class="dock-tooltip">WhatsApp Clinic</span>
+    </a>
+    <a href="mailto:adityarana814498587@gmail.com" class="dock-item" aria-label="Email">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+      <span class="dock-tooltip">Email Clinic</span>
+    </a>
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="dock-item dock-item--instagram" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+      <span class="dock-tooltip">Instagram</span>
+    </a>
+    <a href="https://maps.google.com/?q=100+Feet+Road,+Indiranagar,+Bengaluru+560038" target="_blank" rel="noopener noreferrer" class="dock-item dock-item--map" aria-label="Google Maps">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+      <span class="dock-tooltip">Google Maps</span>
+    </a>
+  </aside>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Book Appointment</span>
+        </nav>
+        <h1 class="display-title" style="max-width: 18ch;">Book your <span class="serif-accent">clinic visit.</span></h1>
+        <p class="section-lead" style="margin-top: 18px;">
+          Choose your treatment, preferred dental specialist, and time slot below—or reach us directly at +91 7815004848.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="booking">
+      <div class="container contact-layout">
+        <!-- Left: Tabbed Booking & Inquiry Forms -->
+        <div class="form-card">
+          <div class="tab-switcher" role="tablist" aria-label="Booking Mode">
+            <button type="button" class="tab-btn js-contact-tab is-active" data-tab="booking" role="tab" aria-selected="true" aria-controls="panel-booking">
+              Book Appointment
+            </button>
+            <button type="button" class="tab-btn js-contact-tab" data-tab="inquiry" role="tab" aria-selected="false" aria-controls="panel-inquiry">
+              Ask a Dentist
+            </button>
+          </div>
+
+          <!-- Appointment Booking Form (Primary) -->
+          <div id="panel-booking" class="js-contact-panel" role="tabpanel">
+            <form id="booking-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="booking-name" class="form-label">Patient Full Name <span>*</span></label>
+                  <input type="text" id="booking-name" class="form-control" placeholder="e.g., Aarav Sharma" required>
+                  <span class="field-error" id="booking-name-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="booking-phone" class="form-label">Mobile / WhatsApp <span>*</span></label>
+                  <input type="tel" id="booking-phone" class="form-control" placeholder="+91 7815004848" required>
+                  <span class="field-error" id="booking-phone-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="booking-email" class="form-label">Email Address <span>*</span></label>
+                  <input type="email" id="booking-email" class="form-control" placeholder="patient@email.com" required>
+                  <span class="field-error" id="booking-email-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="booking-date" class="form-label">Preferred Visit Date <span>*</span></label>
+                  <input type="date" id="booking-date" class="form-control" required>
+                  <span class="field-error" id="booking-date-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="booking-treatment" class="form-label">Treatment / Reason</label>
+                  <select id="booking-treatment" class="form-control">
+                    <option value="preventive-checkup">Digital Checkup &amp; Cleaning (₹1,499)</option>
+                    <option value="smile-design">Smile Design &amp; Teeth Whitening</option>
+                    <option value="aligners">Invisible Clear Aligners (Free 3D Scan)</option>
+                    <option value="implants">3D Guided Dental Implants</option>
+                    <option value="root-canal">Painless Root Canal Care</option>
+                    <option value="pediatric-care">Pediatric Kid-Friendly Visit</option>
+                    <option value="family-plan">PedioDent Family Care Plan</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="booking-doctor" class="form-label">Preferred Specialist</label>
+                  <select id="booking-doctor" class="form-control">
+                    <option value="Dr. Aditya Rana">Dr. Aditya Rana (Implants &amp; Smile)</option>
+                    <option value="Dr. Meera Nair">Dr. Meera Nair (Orthodontics &amp; Aligners)</option>
+                    <option value="Dr. Kabir Rao">Dr. Kabir Rao (Microscopic Root Canal)</option>
+                    <option value="Dr. Ananya Sen">Dr. Ananya Sen (Pediatric Dentistry)</option>
+                  </select>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <span class="form-label">Select Clinic Time Slot (IST) <span>*</span></span>
+                  <input type="hidden" id="booking-slot" value="">
+                  <div class="slot-grid" role="group" aria-label="Select clinic appointment slot">
+                    <button type="button" class="slot-btn" data-slot="10:00" aria-pressed="false">10:00 AM</button>
+                    <button type="button" class="slot-btn" data-slot="11:30" aria-pressed="false">11:30 AM</button>
+                    <button type="button" class="slot-btn" data-slot="14:00" aria-pressed="false">02:00 PM</button>
+                    <button type="button" class="slot-btn" data-slot="16:00" aria-pressed="false">04:00 PM</button>
+                    <button type="button" class="slot-btn" data-slot="18:00" aria-pressed="false">06:00 PM</button>
+                    <button type="button" class="slot-btn" data-slot="19:30" aria-pressed="false">07:30 PM</button>
+                  </div>
+                  <span class="field-error" id="booking-slot-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label for="booking-notes" class="form-label">Symptoms or Preferences (Optional)</label>
+                  <textarea id="booking-notes" class="form-control" style="min-height: 82px;" placeholder="Share tooth sensitivity, pain location, or preferred language..."></textarea>
+                </div>
+              </div>
+
+              <button type="submit" id="booking-submit" class="btn btn--obsidian" style="margin-top: 10px;">
+                Confirm Appointment
+                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </button>
+
+              <div id="booking-alert" class="form-alert" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- Ask a Dentist Form -->
+          <div id="panel-inquiry" class="js-contact-panel" role="tabpanel" hidden>
+            <form id="inquiry-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="inquiry-name" class="form-label">Full Name <span>*</span></label>
+                  <input type="text" id="inquiry-name" class="form-control" placeholder="Your name" required>
+                  <span class="field-error" id="inquiry-name-error" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="inquiry-email" class="form-label">Email Address <span>*</span></label>
+                  <input type="email" id="inquiry-email" class="form-control" placeholder="you@email.com" required>
+                  <span class="field-error" id="inquiry-email-error" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="inquiry-phone" class="form-label">Phone / WhatsApp</label>
+                  <input type="tel" id="inquiry-phone" class="form-control" placeholder="+91 7815004848">
+                  <span class="field-error" id="inquiry-phone-error" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="inquiry-service" class="form-label">Dental Topic <span>*</span></label>
+                  <select id="inquiry-service" class="form-control" required>
+                    <option value="">Select topic...</option>
+                    <option value="smile-design">Smile Design &amp; Veneers</option>
+                    <option value="aligners">Clear Aligners Cost &amp; Duration</option>
+                    <option value="implants">Dental Implants Estimate</option>
+                    <option value="emergency">Toothache / Emergency</option>
+                  </select>
+                  <span class="field-error" id="inquiry-service-error" aria-live="polite"></span>
+                </div>
+                <div class="form-group form-group--full">
+                  <label for="inquiry-message" class="form-label">Your Question <span>*</span></label>
+                  <textarea id="inquiry-message" class="form-control" placeholder="Describe your dental question..." required></textarea>
+                  <span class="field-error" id="inquiry-message-error" aria-live="polite"></span>
+                </div>
+              </div>
+              <button type="submit" id="inquiry-submit" class="btn btn--obsidian" style="margin-top: 10px;">Send Question</button>
+              <div id="inquiry-alert" class="form-alert" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Right: Direct Contact Cards & Map -->
+        <div style="display: grid; gap: 16px;">
+          <div class="availability-pill" style="margin-bottom: 4px; width: fit-content;">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="studio-hours-badge">Mon–Sat · 09:30–20:30 IST</span>
+          </div>
+
+          <a href="tel:+917815004848" class="contact-channel-card">
+            <div class="card__icon" style="margin-bottom:0;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </div>
+            <div>
+              <strong>Call Clinic Desk</strong>
+              <div style="font-size:0.88rem;color:var(--text-muted);">+91 7815004848</div>
+            </div>
+          </a>
+
+          <a href="https://wa.me/917815004848?text=Hi%20PedioDent%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="contact-channel-card">
+            <div class="card__icon" style="margin-bottom:0;background:var(--accent-success-soft);color:var(--accent-success);">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            </div>
+            <div>
+              <strong>WhatsApp Appointments</strong>
+              <div style="font-size:0.88rem;color:var(--text-muted);">+91 7815004848 · Instant slot help</div>
+            </div>
+          </a>
+
+          <div class="contact-channel-card" style="justify-content: space-between;">
+            <div style="display:flex;align-items:center;gap:16px;">
+              <div class="card__icon" style="margin-bottom:0;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div>
+                <strong>Clinic Email</strong>
+                <div style="font-size:0.88rem;color:var(--text-muted);word-break:break-all;">adityarana814498587@gmail.com</div>
+              </div>
+            </div>
+            <button type="button" id="copy-email-btn" class="btn btn--secondary btn--sm">Copy</button>
+          </div>
+
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="contact-channel-card">
+            <div class="card__icon" style="margin-bottom:0;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </div>
+            <div>
+              <strong>Follow on Instagram</strong>
+              <div style="font-size:0.88rem;color:var(--text-muted);">@pediodent · Smile makeovers &amp; hygiene tips</div>
+            </div>
+          </a>
+
+          <div class="map-card">
+            <iframe
+              class="map-frame"
+              style="height: 250px;"
+              title="PedioDent Indiranagar Bengaluru Map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=100+Feet+Road,+Indiranagar,+Bengaluru,+Karnataka+560038&amp;output=embed">
+            </iframe>
+            <div style="padding: 16px 20px; display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
+              <div>
+                <strong style="font-size:0.93rem;">100 Feet Road, Indiranagar</strong>
+                <div style="font-size:0.82rem;color:var(--text-muted);">Bengaluru, Karnataka 560038</div>
+              </div>
+              <a href="https://maps.google.com/?q=100+Feet+Road,+Indiranagar,+Bengaluru+560038" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">Directions →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="color:#FAF9F6;"><img src="assets/icons/logo.svg" alt="" width="34" height="34"><span>PedioDent</span></a>
+          <p style="color:var(--text-on-dark-muted); font-size:0.92rem; margin-top:14px; max-width:34ch;">Gentle modern dental care in Indiranagar, Bengaluru.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Clinic Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Treatments</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Direct Contact</h3>
+          <ul class="footer-links">
+            <li><a href="tel:+917815004848">+91 7815004848</a></li>
+            <li><a href="mailto:adityarana814498587@gmail.com">adityarana814498587@gmail.com</a></li>
+            <li><a href="https://wa.me/917815004848" target="_blank" rel="noopener noreferrer">WhatsApp Clinic</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Smile Care Reminders</h3>
+          <form class="newsletter-form js-newsletter-form" novalidate>
+            <label for="footer-newsletter-contact" class="sr-only">Email address</label>
+            <input type="email" id="footer-newsletter-contact" placeholder="you@email.com" required>
+            <button type="submit" class="btn btn--primary btn--sm">Subscribe</button>
+          </form>
+          <p class="newsletter-status" aria-live="polite" style="font-size:0.82rem;margin-top:8px;min-height:1.2em;"></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 PedioDent Dental Clinic · Dr. Aditya Rana.</span>
+        <div style="display:flex;gap:18px;"><a href="sitemap.xml">Sitemap</a><a href="robots.txt">Robots.txt</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <div class="modal-overlay" id="search-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="search-modal-label">
+    <div class="search-dialog">
+      <div class="search-dialog__head">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <label id="search-modal-label" for="search-input" class="sr-only">Search website content</label>
+        <input type="search" id="search-input" class="search-dialog__input" placeholder="Search treatments, doctors, reviews, booking...">
+        <button type="button" class="btn btn--secondary btn--sm" id="search-close-btn">Esc</button>
+      </div>
+      <div class="search-dialog__results" id="search-results"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
