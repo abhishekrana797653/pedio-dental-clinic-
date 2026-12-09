@@ -127,13 +127,13 @@
 /* ---------- PedioDent Hero & Right Contact Dock Responsive Rules ---------- */
 @media (max-width: 900px) {
   .dental-hero__backdrop-text {
-    margin-top: -40px;
+    margin-top: 0;
   }
 
   .dental-hero__portrait-wrap {
-    width: clamp(240px, 48vw, 340px);
-    height: clamp(300px, 42vh, 390px);
-    bottom: -24px;
+    width: clamp(260px, 52vw, 360px);
+    height: clamp(280px, 38vh, 360px);
+    bottom: -18px;
   }
 
   .dental-hero__bottom {
@@ -158,7 +158,7 @@
 
   .dental-hero__backdrop-text {
     font-size: clamp(2.6rem, 13.5vw, 4rem);
-    margin-top: -60px;
+    margin-top: 0;
   }
 
   .right-contact-dock {
